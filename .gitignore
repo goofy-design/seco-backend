@@ -1,0 +1,30 @@
+node_modules
+.env
+
+# Environment variables
+.env
+.env.production
+.dev.env
+.dockerignore
+DOCKER_SETUP.md
+Dockerfile
+docker-compose.yml
+
+# Node modules
+node_modules
+
+/dist
+
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Dependency directories
+node_modules
+
+# Optional npm cache directory
+.npm
+
+# Optional eslint cache directory
+.eslintcache    
